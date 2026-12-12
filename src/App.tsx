@@ -156,7 +156,7 @@ export default function App() {
       const offer = await pc.createOffer();
       await pc.setLocalDescription(offer);
 
-      const baseUrl = "https://api.openai.com/v1/realtime/client_secrets ";
+      const baseUrl = "https://api.openai.com/v1/realtime/client_secrets";
       const model = "gpt-realtime0-2.1"";
       const sdpResponse = await fetch(`${baseUrl}?model=${model}`, {
         method: "POST",
