@@ -28,7 +28,7 @@ export default async function handler(req: any, res: any) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'gpt-4o-realtime-preview',
+        model: 'gpt-realtime-2.1',
         voice: 'alloy',
         instructions: `You are a professional tattoo consultant.
 CRITICAL: You have visual eyes. You will receive screenshots of the user's camera every 500ms.
