@@ -156,8 +156,8 @@ export default function App() {
       const offer = await pc.createOffer();
       await pc.setLocalDescription(offer);
 
-      const baseUrl = "https://api.openai.com/v1/live/sessions";
-      const model = "gpt-6-luna"";
+      const baseUrl = "https://api.openai.com/v1/realtime/client_secrets ";
+      const model = "gpt-realtime0-2.1"";
       const sdpResponse = await fetch(`${baseUrl}?model=${model}`, {
         method: "POST",
         body: offer.sdp,
